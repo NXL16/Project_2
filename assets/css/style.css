@@ -1,0 +1,732 @@
+* {
+    box-sizing: border-box
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ====================common=================== */
+a {
+    text-decoration: none;
+}
+
+img {
+    pointer-events: none;
+}
+
+.main-content {
+    width: 1170px;
+    max-width: calc(100% - 48px);
+    margin: 0 auto;
+}
+
+.btn {
+    color: #FFF;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 0 41px;
+    min-width: 186px;
+    line-height: 68px;
+    border-radius: 14px;
+    background: #1EBFC1;
+    box-shadow: 0 10px 50px 0 rgba(0, 0, 0, 0.05);
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.heading-lv2,
+.heading-lv2 a {
+    color: #0D1111;
+    font-size: 4.2rem;
+    font-weight: 700;
+    line-height: 1.33;
+}
+
+/* ==================header================== */
+.header {
+    background-color: #fff;
+}
+
+.header.fixed {
+    z-index: 1;
+    position: sticky;
+    top: -44px;
+}
+
+.header .body {
+    padding: 52px 0 8px;
+    display: flex;
+    align-items: center;
+}
+
+.nav {
+    margin-left: auto;
+}
+
+.nav ul {
+    display: flex;
+}
+
+.nav a {
+    color: #2F3A3B;
+    padding: 8px 19.5px;
+}
+
+.action .action-link:hover,
+.nav a:hover {
+    color: #2F3A3B;
+    text-shadow: 1px 0 0 currentColor;
+}
+
+.action .action-link {
+    margin-left: 153px;
+    color: #494949;
+    text-align: center;
+}
+
+.action .action-btn {
+    margin-left: 24px;
+    display: inline-block;
+    padding: 0 16px;
+    min-width: 108px;
+    line-height: 46px;
+    color: #1EBFC1;
+    text-align: center;
+    font-weight: 600;
+    border-radius: 6px;
+    border: 1px solid #1EBFC1;
+}
+
+.action .action-btn:hover {
+    background: #1EBFC1;
+    color: white;
+    transition: 0.3s;
+}
+
+/* ======================hero===================*/
+.hero {
+    padding: 42px 0 79px;
+}
+
+.hero .body {
+    display: flex;
+}
+
+.hero .content-block {
+    width: 40%;
+}
+
+.hero .content-block .top-title {
+    margin-top: 93px;
+    color: #767E7E;
+    font-size: 1.4rem;
+    line-height: normal;
+}
+
+.hero .content-block .title {
+    margin-top: 18px;
+    color: #0D1111;
+    font-size: 6.2rem;
+    font-weight: 700;
+    line-height: 1.16;
+}
+
+.hero .content-block .desc {
+    margin-top: 46px;
+    width: 82%;
+    color: #9DA6A5;
+    font-size: 1.8rem;
+    line-height: 1.77;
+}
+
+.hero .content-block .desc-span {
+    display: inline-block;
+}
+
+.hero .cta-group {
+    margin-top: 52px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero .cta-group .play-video {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    background: #FFF;
+    box-shadow: 0 22px 50px 0 rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero .cta-group .play-video:hover {
+    cursor: pointer;
+    background: #f7f7f7;
+}
+
+/* ================hero right=============== */
+.hero .media-block {
+    position: relative;
+    margin-left: 136px;
+}
+
+.hero .media-block .media {
+    height: 631px;
+    width: 576px;
+    object-fit: cover;
+}
+
+/* course */
+.hero .media-course {
+    position: absolute;
+    top: 149px;
+    left: -40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    width: 157px;
+    height: 75px;
+    border-radius: 18px;
+    background: #FEFEFD;
+    box-shadow: 0 10px 80px 0 rgba(0, 0, 0, 0.05);
+}
+
+.hero .media-course::after {
+    position: absolute;
+    top: 45px;
+    left: 29px;
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 4px;
+    border-radius: 999px;
+    background: #fff;
+}
+
+.hero .course-icon {
+    width: 36px;
+    height: 40px;
+}
+
+.hero .media-course .detail {
+    width: 55px;
+    color: #0D1111;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: normal;
+}
+
+/* schedules */
+.hero .media-schedules {
+    position: absolute;
+    left: -65px;
+    top: 453px;
+    width: 124px;
+    height: 132px;
+    border-radius: 24px;
+    background: #FFF;
+    box-shadow: 0 10px 80px 0 rgba(0, 0, 0, 0.05);
+}
+
+.hero .media-schedules span {
+    display: inline-block;
+    margin: 16px 35px 0;
+    color: #0D1111;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.hero .media-block .schedules-icon {
+    margin: 16px 25px 0;
+    display: block;
+    width: 74px;
+    height: 6px;
+    border-radius: 3px;
+    background: #EDF1F5;
+}
+
+.hero .media-schedules .icon-2 {
+    margin-top: 12px;
+}
+
+.hero .media-schedules .icon-3 {
+    margin-top: 10px;
+}
+
+.hero .media-schedules .icon-4 {
+    margin: 16px 49px 23px;
+    text-align: center;
+    width: 26px;
+}
+
+
+/* =================avatar block===================== */
+.hero .avatar-block {
+    position: absolute;
+    top: 500px;
+    right: 45px;
+    width: 207px;
+    height: 90px;
+    border-radius: 24px;
+    background: #FEFEFD;
+    box-shadow: 0 12px 80px 0 rgba(0, 0, 0, 0.05);
+}
+
+.hero .avatar-block .detail {
+    display: inline-block;
+    margin: 17px 72px 0 35px;
+    color: #0D1111;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.hero .ava-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero .avatar-block .ava {
+    margin-top: 8px;
+    margin-left: -7px;
+    width: 33px;
+    height: 33px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.hero .ava-list .ava:first-child {
+    margin-left: 0;
+}
+
+.hero .avatar-more {
+    background: #1EBFC1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero .avatar-more span {
+    color: #FFF;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: normal;
+}
+
+/* ================features================ */
+.features {
+    margin-top: 70px;
+}
+
+.body-features {
+    width: 88%;
+    padding: 40px 0;
+}
+
+.features .top-title {
+    color: #767E7E;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.features .heading-lv2 {
+    margin-top: 18px;
+    width: 56%;
+}
+
+.features .desc {
+    width: 58%;
+    margin-top: 18px;
+    color: #767E7E;
+    font-size: 1.8rem;
+    line-height: normal;
+}
+
+.features-list {
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.features-list .item-title {
+    margin-top: 26px;
+    color: #0D1111;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.features-list .item-desc {
+    margin-top: 16px;
+    color: #9DA6A5;
+    font-size: 1.6rem;
+    line-height: 1.69;
+}
+
+.features-list .item:nth-child(1) {
+    max-width: 168px;
+}
+
+.features-list .item:nth-child(2) {
+    max-width: 223px;
+}
+
+.features-list .item:nth-child(3) {
+    max-width: 224px;
+}
+
+/* =================course====================== */
+.courses {
+    margin-top: 70px;
+}
+
+.body-courses {
+    padding: 60px 0 185px;
+}
+
+.courses .top-title {
+    color: #767E7E;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.courses .heading-lv2 {
+    margin-top: 18px;
+}
+
+.courses .row-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.courses .row-top .desc {
+    margin-top: 19px;
+    width: 45%;
+    color: #767E7E;
+    font-size: 1.8rem;
+    line-height: 1.78;
+}
+
+.courses .row-top .all-course {
+    color: #1EBFC1;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration-line: underline;
+}
+
+.courses .course-list {
+    margin-top: 79px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.courses .course-list .item {
+    position: relative;
+}
+
+.courses .item .thumb {
+    width: 359px;
+    height: 393px;
+    object-fit: cover;
+    border-radius: 8px;
+    opacity: 0.7;
+    background: #D0EFED;
+}
+
+.courses .course-detail {
+    position: absolute;
+    top: 322px;
+    left: 17px;
+    padding: 18px 25px 29px;
+    width: 325px;
+    height: 195px;
+    border-radius: 8px;
+    background: #FFF;
+    box-shadow: 0 16px 90px 0 rgba(0, 0, 0, 0.05);
+}
+
+.heading-lv2:not(h2) {
+    font-size: 2.2rem;
+}
+
+.course-detail .cost {
+    margin-top: 16px;
+    color: #767E7E;
+    font-size: 1.6rem;
+    line-height: normal;
+}
+
+.course-detail .cost span {
+    color: #0D1111;
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.course-detail .desc {
+    margin-top: 6px;
+    color: #9DA6A5;
+    font-size: 1.4rem;
+    line-height: normal;
+}
+
+.course-detail .static {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+    color: #9DA6A5;
+    font-size: 1.4rem;
+    line-height: normal;
+}
+
+.course-detail .static span {
+    display: flex;
+    align-items: center;
+}
+
+.course-detail .static span::before {
+    margin-right: 10px;
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #1EBFC1;
+}
+
+/* ============countdown==================== */
+.countdown {
+    margin-top: 144px;
+}
+
+.countdown .body {
+    padding: 60px 0;
+    width: 74%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.countdown .item .static {
+    color: #0D1111;
+    text-align: center;
+    font-size: 6.2rem;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.countdown .item .desc {
+    margin-top: 11px;
+    color: #767E7E;
+    text-align: center;
+    font-size: 1.8rem;
+    line-height: normal;
+}
+
+/* ===========feedback================= */
+.feedback {
+    margin-top: 187px;
+}
+
+.feedback .body {
+    position: relative;
+    padding: 17px 0;
+    display: flex;
+}
+
+.feedback .response-content {
+    width: 36%;
+}
+
+.response-content .block-quote {
+    margin-top: 37px;
+}
+
+.response-content .comment {
+    margin-top: 27px;
+    color: #5D6564;
+    font-size: 3.2rem;
+    line-height: 1.5;
+}
+
+.response-content .desc {
+    display: flex;
+    align-items: center;
+    margin-top: 33px;
+    color: #767E7E;
+    font-size: 1.6rem;
+    line-height: normal;
+}
+
+.response-content .desc strong {
+    display: flex;
+    align-items: center;
+    margin-right: 6px;
+    color: #070707;
+    font-size: 1.6rem;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.response-content .desc strong::before {
+    display: inline-block;
+    margin-right: 5px;
+    content: "";
+    width: 8px;
+    height: 2px;
+    background: #070707;
+}
+
+.feedback .feedback-cta {
+    display: flex;
+    gap: 30px;
+    margin-top: 52px;
+}
+
+.feedback-cta .cta-btn-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #2AC9BF;
+}
+
+/* avatar member */
+.feedback .ava-fb {
+    position: absolute;
+    width: 78px;
+    height: 78px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.feedback .ava-fb1 {
+    width: 92px;
+    height: 92px;
+    right: 443px;
+    top: 0;
+}
+
+.feedback .ava-fb2 {
+    width: 110px;
+    height: 110px;
+    right: 0;
+    top: 19px;
+}
+
+.feedback .ava-fb3 {
+    width: 235px;
+    height: 235px;
+    top: 107px;
+    right: 171px;
+}
+
+.feedback .ava-fb4 {
+    top: 374px;
+    right: 32px;
+}
+
+.feedback .ava-fb5 {
+    bottom: 0;
+    right: 389px;
+}
+
+.feedback .ava-fb6 {
+    top: 258px;
+    left: 491px;
+}
+
+/* ================admit==================== */
+.admit {
+    margin-top: 113px;
+    background: #DEF6F5;
+}
+
+.admit .body {
+    display: flex;
+    align-items: center;
+    padding: 76px 0 88px;
+}
+
+.admit .desc {
+    margin-top: 18px;
+    color: #767E7E;
+    font-size: 1.8rem;
+    line-height: normal;
+}
+
+.admit .body .btn {
+    background: #2AC9BF;
+    margin-left: 410px;
+}
+
+/* ======================footer=================== */
+.footer {
+    margin-top: 130px;
+    background: #FFFFFF;
+}
+
+.footer .row-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer .title {
+    color: #2E2E2E;
+    font-size: 1.8rem;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.footer .list li {
+    margin-top: 18px;
+}
+
+.footer .list li:first-child {
+    margin-top: 26px;
+}
+
+.footer li a {
+    color: #535353;
+    font-size: 1.6rem;
+    line-height: normal;
+}
+
+.footer .list-item a {
+    display: flex;
+    align-items: center;
+}
+
+.footer .column .social-icon {
+    margin-right: 9px;
+}
+
+/* copyright */
+.footer .copy-right .desc {
+    margin-top: 80px;
+    padding-bottom: 50px;
+    text-align: center;
+    color: #B0B5B4;
+    font-size: 1.8rem;
+    line-height: normal;
+}
